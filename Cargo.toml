@@ -1,0 +1,11 @@
+[package]
+name = "trema"
+version = "0.1.1"
+edition = "2024"
+description = "Memory, tracing, and multi-agent orchestration for Rust AI agents"
+license = "MIT"
+repository = "https://github.com/Fayob/trema"
+keywords = ["ai", "agents", "memory", "tracing", "multi-agent"]
+categories = ["asynchronous", "development-tools"]
+
+[dependencies]
