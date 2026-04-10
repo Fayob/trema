@@ -1,11 +1,23 @@
-[package]
-name = "trema"
-version = "0.1.1"
+[workspace]
+members = [
+    "crates/trema",
+    "crates/trema-core",
+    "crates/trema-memory",
+    "crates/trema-trace",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
 edition = "2024"
-description = "Memory, tracing, and multi-agent orchestration for Rust AI agents"
 license = "MIT"
 repository = "https://github.com/Fayob/trema"
-keywords = ["ai", "agents", "memory", "tracing", "multi-agent"]
-categories = ["asynchronous", "development-tools"]
+homepage = "https://github.com/Fayob/trema"
+authors = ["Fayob"]
 
-[dependencies]
+[workspace.dependencies]
+async-trait = "0.1"
+tokio = { version = "1", features = ["full"] }
+thiserror = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
